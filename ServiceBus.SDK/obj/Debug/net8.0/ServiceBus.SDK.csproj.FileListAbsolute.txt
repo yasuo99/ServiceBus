@@ -1,0 +1,11 @@
+C:\Users\Thanh\source\repos\ServiceBus.SDK\bin\Debug\net8.0\ServiceBus.SDK.deps.json
+C:\Users\Thanh\source\repos\ServiceBus.SDK\bin\Debug\net8.0\ServiceBus.SDK.dll
+C:\Users\Thanh\source\repos\ServiceBus.SDK\bin\Debug\net8.0\ServiceBus.SDK.pdb
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\ServiceBus.SDK.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\ServiceBus.SDK.AssemblyInfoInputs.cache
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\ServiceBus.SDK.AssemblyInfo.cs
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\ServiceBus.SDK.csproj.CoreCompileInputs.cache
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\ServiceBus.SDK.dll
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\refint\ServiceBus.SDK.dll
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\ServiceBus.SDK.pdb
+C:\Users\Thanh\source\repos\ServiceBus.SDK\obj\Debug\net8.0\ref\ServiceBus.SDK.dll
